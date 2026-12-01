@@ -1,8 +1,9 @@
-# Jordan's Secret Box
+# Ivan-Serralta Secret Box
 
-my first docker project!! it prints a secret message that nobody can read.
+My final Linux project secret-box!
+
+to build it: 
+    docker build -t mybox https://github.com/Ivan-Serralta/secret-box.git#main
 
 to run it:
-
-    docker build -t box .
-    docker run --rm box
+	docker run --rm mybox

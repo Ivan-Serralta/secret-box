@@ -1,2 +1,11 @@
-Level 1 is locked with a Caesar shift.
-Good luck, it is basically unbreakable lol.
+Well well well.
+So you're trying to open my secret box well thats never going to happen!
+
+I guess I could give you a few hints, but I know you will never open it in a million years.
+
+Level 1: secret1.txt uses a Caesar cipher
+Level 2: uses AES-256-CBC encoding. The password is one word from wordlist.txt.
+Prove a break by opening an Issue on my repository with the sha256 of the flag.
+Never post the flag itself.
+
+Good luck!!! Your going to need it!
